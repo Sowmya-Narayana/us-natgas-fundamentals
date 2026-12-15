@@ -1,0 +1,8 @@
+pandas>=2.0
+numpy
+requests
+matplotlib
+statsmodels
+scikit-learn
+streamlit
+plotly
